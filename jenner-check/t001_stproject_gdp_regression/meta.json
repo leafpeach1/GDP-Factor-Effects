@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_stproject_gdp_regression",
+  "source_file": "STProject.sas",
+  "source_blob_sha": "efedae7399f91fc85804804fd092bd50563c4fb8",
+  "source_commit": "8ead77558273aae82cc4eddabddfa84223b6a241",
+  "notes": "Thesis regression script correlating GDP against inflation, gross fixed capital formation, trade, CO2, and FDI over 20 yearly observations (PROC PRINT, MEANS, three PROC REG models, SGPLOT, CORR). Original read a hardcoded SAS Studio path (/home/u63652615/sasuser.v94/data - Sheet1.csv); swapped to inline DATALINES with a small 2004-2023 macro dataset (Year GDP GFCI Trade CO2 FDI Inflation) shaped to match the column layout and value ranges implied by the README (7 variables, 20 observations, correlation strongest for inflation). PROC logic, options, and titles left exactly as written."
+}
