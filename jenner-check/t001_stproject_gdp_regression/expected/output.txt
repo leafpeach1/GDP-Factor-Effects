@@ -1,0 +1,123 @@
+
+  Obs  Year   GDP  GFCI  Trade  CO2  FDI  Inflation
+    1  2004   2.1  21.3   45.2  5.1  1.8        2.3
+    2  2005     3  21.8     46  5.2    2        3.1
+    3  2006   2.7    22   47.1  5.3  2.2        2.9
+    4  2007   1.9  21.5   46.8  5.2  1.9        2.5
+    5  2008   0.4  20.9     44    5  1.6        4.2
+    6  2009  -2.5  19.8   39.5  4.7  1.2       -0.4
+    7  2010   2.6  20.5   43.9  4.9  1.7        1.8
+    8  2011   1.8    21   45.6    5  1.9          3
+    9  2012   2.3  21.4   44.9    5  1.8        2.6
+   10  2013   2.1  21.6   45.3  5.1    2        1.9
+   11  2014   2.5  22.1   46.7  5.2  2.1        2.2
+   12  2015   2.9  22.7   47.5  5.1  2.3        1.1
+   13  2016   1.7  22.3   46.2    5    2        1.5
+   14  2017   2.4  22.9     48  5.2  2.2        2.4
+   15  2018     3  23.5   49.1  5.3  2.4        2.9
+   16  2019   2.6  23.2   48.4  5.1  2.3        2.3
+   17  2020  -3.4  20.1   38.6  4.4  1.4        1.2
+   18  2021   5.8    24   50.2  4.9  2.6        4.5
+   19  2022   2.1  23.6   49.5    5  2.4        7.8
+   20  2023   1.6  23.4   48.9    5  2.2        5.9
+
+                                                  The MEANS Procedure
+
+ Variable         N           Mean        Std Dev        Minimum        Maximum
+ ------------------------------------------------------------------------------
+ GDP             20      1.8800000      1.9327101     -3.4000000      5.8000000
+ Inflation       20      2.7850000      1.7762394     -0.4000000      7.8000000
+ ------------------------------------------------------------------------------
+
+               Linear Regression with the GDP being the Dependent Variable and the GFCI being Independent
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: GDP                                                 
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   5        61.07342     12.21468     17.28    <.0001
+Error                  14         9.89858      0.70704                    
+Corrected Total        19        70.97200                                 
+
+Root MSE           0.84086    R-Square            0.8605
+Dependent Mean       1.88000    Adj R-Sq            0.8107
+Coeff Var         44.72647
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   0.43814        11.57455      0.04    0.9703
+GFCI              1  -1.94486         0.63335     -3.07    0.0083
+Trade             1   1.00536         0.35728      2.81    0.0138
+CO2               1  -1.90448         1.86953     -1.02    0.3256
+FDI               1   4.05713         2.40483      1.69    0.1137
+Inflation         1  -0.23430         0.16553     -1.42    0.1788
+
+               Linear Regression with the GDP being the Dependent Variable and the GFCI being Independent
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: GDP                                                 
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         9.80510      9.80510      2.89    0.1066
+Error                  18        61.16690      3.39816                    
+Corrected Total        19        70.97200                                 
+
+Root MSE           1.84341    R-Square            0.1382
+Dependent Mean       1.88000    Adj R-Sq            0.0903
+Coeff Var         98.05373
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   0.75365         0.78076      0.97    0.3472
+Inflation         1   0.40443         0.23809      1.70    0.1066
+
+               Linear Regression with the GDP being the Dependent Variable and the GFCI being Independent
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: GDP                                                 
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1        34.78119     34.78119     17.30    0.0006
+Error                  18        36.19081      2.01060                    
+Corrected Total        19        70.97200                                 
+
+Root MSE           1.41796    R-Square            0.4901
+Dependent Mean       1.88000    Adj R-Sq            0.4617
+Coeff Var         75.42322
+
+                       Parameter Estimates                        
+
+Variable         DF   Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  ---------  --------------  --------  --------
+Intercept         1  -22.70011         5.91832     -3.84    0.0012
+GFCI              1    1.11829         0.26887      4.16    0.0006
+
+               Linear Regression with the GDP being the Dependent Variable and the GFCI being Independent
+
+               Linear Regression with the GDP being the Dependent Variable and the GFCI being Independent
+
+                    The CORR Procedure
+                       2 Variables:    GDP   Inflation
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+GDP              20   1.88000   1.93271  37.60000  -3.40000   5.80000
+Inflation        20   2.78500   1.77624  55.70000  -0.40000   7.80000
+   Pearson Correlation Coefficients, N = 20
+          Prob > |r| under H0: Rho=0
+                 GDP  Inflation
+--------  --------  --------
+GDP        1.00000   0.37169
+              .       0.1066
+Inflation   0.37169   1.00000
+            0.1066      .
